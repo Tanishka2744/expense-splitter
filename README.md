@@ -1,16 +1,62 @@
-# React + Vite
+# 💸 Expense Splitter – React
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A modern and beginner-friendly Expense Splitter application built using React JS and CSS. Add people's expenses, calculate the total amount, and automatically split expenses equally.
 
-Currently, two official plugins are available:
+## ✨ Features
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+- Add people's names and expenses
+- Calculate total expenses automatically
+- Calculate equal share per person
+- Display total number of people
+- Remove people from the expense list
+- Dynamic expense summary
+- Modern and responsive UI
 
-## React Compiler
+## 🛠️ Technologies Used
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- React JS
+- JavaScript
+- CSS3
+- Vite
 
-## Expanding the ESLint configuration
+## 🚀 Getting Started
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+1. Clone the repository:
+
+   ```bash
+   git clone https://github.com/Tanishka2744/expense-splitter.git
+   ```
+
+2. Navigate to the project folder:
+
+   ```bash
+   cd expense-splitter
+   ```
+
+3. Install dependencies:
+
+   ```bash
+   npm install
+   ```
+
+4. Start the development server:
+
+   ```bash
+   npm run dev
+   ```
+
+## 📚 Concepts Learned
+
+- React useState Hook
+- Event Handling
+- Array Methods (map, filter, reduce)
+- State Updates
+- Dynamic Calculations
+- Conditional Rendering
+
+## 👩‍💻 Created By
+
+**Code With Tanishka**
+
+- GitHub: https://github.com/Tanishka2744
+- Portfolio: https://tanishka-dev.vercel.app/
